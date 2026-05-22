@@ -1,0 +1,178 @@
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#1e1e1e;
+    color:white;
+}
+
+header{
+    background:#c62828;
+    padding:20px;
+    text-align:center;
+}
+
+nav ul{
+    list-style:none;
+    padding:0;
+}
+
+nav li{
+    display:inline-block;
+    margin:0 15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+main{
+    padding:20px;
+}
+
+.hero img{
+    width:70%;
+    max-width:800px;
+    border-radius:10px;
+    display:block;
+    margin:auto;
+}}
+
+.legends{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#2b2b2b;
+    padding:15px;
+    border-radius:10px;
+    width:250px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.weapons-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.weapon-card {
+    background: #2b2b2b;
+    padding: 15px;
+    border-radius: 12px;
+    width: 250px;
+    text-align: center;
+}
+
+.weapon-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    background: #444;
+    padding: 10px;
+}
+
+.weapon-card h3 {
+    margin-top: 10px;
+    color: #ffffff;
+}
+
+.weapon-card p {
+    color: #d0d0d0;
+    font-size: 14px;
+}
+
+.map-section {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.map-image {
+    width: 80%;
+    max-width: 900px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+.rank-info table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.rank-info th,
+.rank-info td{
+    border:2px solid #444;
+    padding:12px;
+    text-align:center;
+}
+
+.rank-info th{
+    background-color:#b30000;
+    color:white;
+}
+
+.stats,
+.tips{
+    width:80%;
+    margin:auto;
+    margin-top:40px;
+}
+
+.stats ul,
+.tips ol{
+    line-height:2;
+}
+
+.hero img{
+    width:65%;
+    max-width:850px;
+    display:block;
+    margin:auto;
+    border-radius:10px;
+}
+
+.extras{
+    width:80%;
+    margin:auto;
+    margin-top:40px;
+    text-align:center;
+}
+
+.extras a{
+    color:#ff4444;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.extras a:hover{
+    text-decoration:underline;
+}
+
+iframe{
+    margin-top:20px;
+    border-radius:10px;
+    max-width:100%;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+    margin-top:20px;
+}
